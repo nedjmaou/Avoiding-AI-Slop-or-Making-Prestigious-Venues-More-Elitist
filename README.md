@@ -12,8 +12,9 @@ One essay that has stayed with me since I was a newcomer to academia, struggling
 Whether I like it or not, I am part of a bubble, so I try to remain conscious of the possibility that I might reproduce the very behaviours I experienced from others as a junior, clueless, minoritised academic. The higher up the academic ladder we climb, the more embedded we become in the structures we once questioned. That is, as overworked academics, discussing and complaining about these problems within that same bubble, it is easy to become part of the very structures that shape academic hierarchies and aspects of academic life that we once deeply disliked but eventually came to accept as simply the way things are. After all, "what can we do, and who are we to question the rules?"
 
 Therefore, reflections on these issues should not involve only ourselves and like-minded friends and colleagues, but also people outside our usual circles.
-_(PS. If you are one of the people who emailed me reading this, I apologise for not replying. I genuinely cannot take on any more responsibilities. I am serving as a SAC, and I already have my fair share of academic overwork.)
-_
+
+*(PS. If you are one of the people who emailed me reading this, I apologise for not replying. I genuinely cannot take on any more responsibilities. I am serving as a SAC, and I already have my fair share of academic overwork.)*
+
 
 ## Who gets to participate in prestigious venues?
 Although I understand the rationale behind requiring authors to contribute to the reviewing process and the need to discourage low-quality submissions, I worry about the assumptions underlying some of these proposals. For newcomers around the world, getting into graduate school is becoming increasingly complicated, and people are starting from very different positions. Not everyone has access to an experienced professor who can guide them through the publishing process, nominate them for reviewing responsibilities, or introduce them to the right academic networks.
