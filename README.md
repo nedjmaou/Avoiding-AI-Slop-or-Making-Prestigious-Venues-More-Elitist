@@ -5,9 +5,11 @@ by *Nedjma Ousidhoum*
 **TL;DR** (added after receiving an email from AAAI2027 and seeing the ICML2027 discussion about introducing a submission fee): I worry that, in trying to avoid AI slop, we might simply end up with 
 *premium AI slop* and more gatekeeping, making prestigious venues accessible only to those who can afford it (financially, through their networks, or both).
 
-This is why I question some of these initiatives. See the blog post for the full argument and some practical suggestions.
+*This is why I question some of these initiatives. See the blog post for the full argument and some practical suggestions.*
 
-——
+
+—————————
+
 Like many of my peers, I receive all sorts of requests in my mailbox. Recently, however, a new type of email has caught my attention: requests from newcomers and researchers from the Global South asking me to act as a service contributor for their upcoming ACL/ARR submissions. I have also heard from colleagues in an adjacent field that they receive similar requests from students offering them authorship, without doing any actual work, simply to avoid the randomness of the process.
 This has made me think about the discussions we have among established researchers—often based at well-resourced, predominantly Western institutions and publishing at prestigious conferences—about how to improve the state of NLP/ML conferences. It has also made me reflect on the disconnect between these discussions and the realities of researchers trying to enter our community without necessarily having access to the same institutional resources, networks, and opportunities.
 
