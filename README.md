@@ -5,18 +5,16 @@ by *Nedjma Ousidhoum*
 **TL;DR** (added after receiving an email from AAAI2027 and seeing the ICML2027 discussion about introducing a submission fee): I worry that, in trying to avoid AI slop, we might simply end up with 
 *premium AI slop* and more gatekeeping, making prestigious venues accessible only to those who can afford it (financially, through their networks, or both).
 
------
 This is why I question some of these initiatives. See the blog post for the full argument and some practical suggestions.
-Like many of my peers, I cannot respond to all the emails I receive, which typically involve all sorts of requests. Recently, however, a new type of email has caught my attention: requests from newcomers and researchers from the Global South asking me to act as a service contributor for their upcoming ACL/ARR submissions. On a related note, I have also heard from colleagues in an adjacent field that they receive similar requests from students offering them authorship, without doing any actual work, simply to avoid the randomness of the process.
 
+——
+Like many of my peers, I receive all sorts of requests in my mailbox. Recently, however, a new type of email has caught my attention: requests from newcomers and researchers from the Global South asking me to act as a service contributor for their upcoming ACL/ARR submissions. I have also heard from colleagues in an adjacent field that they receive similar requests from students offering them authorship, without doing any actual work, simply to avoid the randomness of the process.
 This has made me think about the discussions we have among established researchers—often based at well-resourced, predominantly Western institutions and publishing at prestigious conferences—about how to improve the state of NLP/ML conferences. It has also made me reflect on the disconnect between these discussions and the realities of researchers trying to enter our community without necessarily having access to the same institutional resources, networks, and opportunities.
 
 There is no doubt that we are dealing with an increasing number of submissions, reviewer fatigue, and concerns about the quality of reviews. That said, some proposed solutions to these legitimate problems deserve closer scrutiny. These include requiring all authors to nominate a service contributor to avoid entering a lottery and risking desk rejection, as well as desk-rejecting papers that do not meet certain quality expectations (see https://aclrollingreview.org/qualifications?googsrc=ai-uk).
-
 Are we solving existing problems, or are we creating additional barriers for people who are already disadvantaged? For instance, since we keep talking about inclusion and "low-resource" NLP, how can we achieve these goals if we are creating new barriers for people who are experimenting? Isn't this yet another hurdle that reproduces existing inequalities?
 
 One essay that has stayed with me since I was a newcomer to academia, struggling with impostor feelings, is a short piece by the French sociologist Pierre Bourdieu, Le racisme de l'intelligence (The Racism of Intelligence). More than a decade later, I find myself in positions of responsibility, reflecting on this form of essentialism.
-
 Whether I like it or not, I am part of a bubble, so I try to remain conscious of the possibility that I might reproduce the very behaviours I experienced from others as a junior, clueless, minoritised academic. The higher up the academic ladder we climb, the more embedded we become in the structures we once questioned. That is, as overworked academics, discussing and complaining about these problems within that same bubble, it is easy to become part of the very structures that shape academic hierarchies and aspects of academic life that we once deeply disliked but eventually came to accept as simply the way things are. After all, "what can we do, and who are we to question the rules?"
 
 Therefore, reflections on these issues should not involve only ourselves and like-minded friends and colleagues, but also people outside our usual circles.
